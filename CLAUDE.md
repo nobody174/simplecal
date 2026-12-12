@@ -13,7 +13,7 @@ UI rule: for any button or tappable control, follow 06-reference-library/button-
 ## Project notes
 - All meals, kcal values and goals live in the `CONFIG` block at the top of the script in `index.html` — edit there, not scattered through the markup.
 - kcal is computed at read time, so changing a config value also changes history. Keep that in mind before editing existing item kcal.
-- Repo stays private unless the owner raises otherwise.
+- The repo is **public** on GitHub and served by GitHub Pages (checked 2026-12-12). Keep personal details about the user of the app out of commits.
 
 ## Planning files
 Planning files: Shape B. `BACKLOG.md` = active todo list, `ROADMAP.md` = someday ideas and locked decisions, `CHANGELOG.md` = shipped history. Move items to CHANGELOG the moment they are done.

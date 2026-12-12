@@ -2,7 +2,14 @@
 
 Authoritative history of what has shipped.
 
-## v2 — chips redesign
+## 2026-12-12 — documentation
+- Documentation brought up to date with the code.
+
+## 2026-11-28 — license and docs
+- Added `LICENSE` (all rights reserved).
+- Fixed outdated statements and aligned the project documents.
+
+## v2 — chips redesign (2026-11-23)
 
 - Replaced the ×1/×1.5/×2 portion cycling with chips on every card: number chips (`2 3 4 5`) for countable foods, `Liten / Vanlig / Stor` for plate meals
 - New menu: 8 blocks in day order (Frokost, Skolelunsj, Før trening, Etter trening, Middag, Kveldsmat, Drikke, Boostere), no banana/orange
@@ -28,7 +35,7 @@ Authoritative history of what has shipped.
 - Branding: logo + "SimpleCal" header on the day view; one-time welcome page (big logo, name, daily goal, theme, "Kom i gang") for new users — existing users skip it; iPhone launch screens (11 sizes, dark) for the home-screen app
 - Storage key changed to `simplecal.v2` (v1 data is not migrated; the menu ids changed)
 
-## v1 — initial release
+## v1 — initial release (2026-11-23)
 
 - Day view: date navigation, total vs. goal bar with zone band, 5 meal sections + boosters
 - Portions: tap a checked card's chip to cycle ×1 → ×1.5 → ×2 → ×0.5

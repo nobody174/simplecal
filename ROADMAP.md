@@ -13,7 +13,7 @@ Future and unscoped ideas ("someday"), plus locked design decisions. Active work
 
 - Single `index.html` (+ small sw.js/manifest), no backend, no build step.
 - Data in `localStorage` with JSON export/import (merge by date).
-- Zone (3500–4500 kcal), not pass/fail.
+- Zone (goal ±500, by default 3500–4500 kcal), not pass/fail.
 - Dad edits the menu via the `CONFIG` block; son only ticks.
 - Portions are chips, not multipliers (numbers for countables, Liten/Vanlig/Stor for plates).
 - No banana, no orange (allergy).
